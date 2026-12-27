@@ -108,7 +108,6 @@ main { flex: 1; }
   margin: 0 auto;
 }
 .hero b { font-weight: 700; }
-.tag { margin: 128px 0 0; }
 
 .section { padding-top: 120px; }
 .section p { margin: 0 0 16px; }
@@ -188,7 +187,7 @@ main { flex: 1; }
 
 /* home + calamity: quotes */
 .quote { margin: 0; text-align: center; }
-.quote p { font-size: 28px; line-height: 1.5; color: var(--head); max-width: 900px; margin: 0 auto 16px; }
+.quote p { font-size: 28px; line-height: 1.5; color: var(--head); max-width: 900px; margin: 0 auto 16px; text-wrap: balance; }
 .quote footer { color: #595959; }
 
 /* events */
@@ -277,7 +276,6 @@ main { flex: 1; }
   .intro { padding-top: 48px; }
   .title { font-size: 30px; }
   .hero { font-size: 26px; }
-  .tag { margin-top: 72px; }
   .section, .events { padding-top: 64px; }
   .split, .product { grid-template-columns: 1fr; gap: 32px; }
   .split h2, .event h2 { font-size: 24px; margin-bottom: 20px; }
