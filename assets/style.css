@@ -188,7 +188,6 @@ main { flex: 1; }
 /* home + calamity: quotes */
 .quote { margin: 0; text-align: center; }
 .quote p { font-size: 28px; line-height: 1.5; color: var(--head); max-width: 900px; margin: 0 auto 16px; text-wrap: balance; }
-.quote footer { color: #595959; }
 
 /* events */
 .events { padding-top: 112px; }
