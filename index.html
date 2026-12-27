@@ -8,3 +8,38 @@ nav: argo
       <h1 class="hero"><b>oddly structured</b> argonauts: awe at their difference, marvel at their <b>outcomes</b></h1>
       <p class="tag">argotactical prevents calamity</p>
     </section>
+
+    <section class="section wrap">
+      <h2>we fix</h2>
+      <p><b>broken transformation programs</b> - AI and technology programs stalled somewhere between the pilot and the payoff.</p>
+      <p><b>broken strategic initiatives</b> - AI strategies that read well and execute poorly.</p>
+      <p><b>broken promises of value</b> - AI investments sold on outcomes nobody is measuring.</p>
+    </section>
+
+    <section class="section wrap">
+      <h2>who we serve</h2>
+      <p>Our services are tailored to leaders of privately held businesses, family enterprises, community development financial institutions and emerging growth companies.</p>
+    </section>
+
+    <section class="section wrap">
+      <blockquote class="quote"><p>Everyone has an AI strategy. Very few have an AI outcome.</p><footer>@argotactical</footer></blockquote>
+    </section>
+
+    <section class="section wrap">
+      <h2>ink</h2>
+{%- assign ai_posts = site.posts | where_exp: "p", "p.tags contains 'ai'" | slice: 0, 3 %}
+{%- if ai_posts.size > 0 %}
+      <ol class="post-list">
+{%- for post in ai_posts %}
+      <li>
+          <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+          <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" | downcase }}</time>{% if post.author %} &middot; {{ post.author }}{% endif %}</p>
+          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>
+      </li>
+{%- endfor %}
+      </ol>
+{%- else %}
+      <p>nothing here yet. Octavius is choosing his words carefully, for once.</p>
+{%- endif %}
+      <p><a href="/ink">all of ink</a></p>
+    </section>
