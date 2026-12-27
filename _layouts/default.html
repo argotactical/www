@@ -49,8 +49,10 @@
   <a class="skip" href="#content">skip to content</a>
   <header class="site-header">
     <a class="logo" href="/" aria-label="argotactical home"><img src="/assets/logo.webp" alt="argotactical" width="44" height="39"></a>
+{% comment %} menu hidden until more pages are showing
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">menu</button>
     {% include nav.html %}
+{% endcomment %}
   </header>
   <main id="content">
 {{ content }}
