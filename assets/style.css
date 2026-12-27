@@ -186,8 +186,7 @@ main { flex: 1; }
 }
 .dots button[aria-current="true"]::before { background: #212121; }
 
-/* home: we fix, who we serve, quote, ink */
-.section h2 { font-size: 32px; font-weight: 600; color: var(--head); margin: 0 0 30px; }
+/* home + calamity: quotes */
 .quote { margin: 0; text-align: center; }
 .quote p { font-size: 28px; line-height: 1.5; color: var(--head); max-width: 900px; margin: 0 auto 16px; }
 .quote footer { color: #595959; }
@@ -285,7 +284,6 @@ main { flex: 1; }
   .label { margin: 32px 0; }
   .carousel .prev, .carousel .next { display: none; }
   .event { margin-bottom: 56px; }
-  .section h2 { font-size: 24px; margin-bottom: 20px; }
   .quote p { font-size: 20px; }
   .post-list h2 { font-size: 22px; }
   .post-list li { margin-bottom: 48px; }
