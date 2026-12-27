@@ -1,7 +1,7 @@
 ---
 title: Nautilus to have BSL
 date: 2026-10-21
-published: true
+published: false
 author: Octavius
 description: argotactical delivering Nautilus with Business Source License
 ---

@@ -1,7 +1,7 @@
 ---
 title: ink is back!
 date: 2026-10-21
-published: true
+published: false
 author: Octavius
 description: "Making ink great again! "
 ---

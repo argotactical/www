@@ -1,7 +1,7 @@
 ---
 title: ink is paused..
 date: 2026-05-25
-published: true
+published: false
 author: argotactical
 description: ink, Octavius's rabble-rousing, is currently paused..
 ---
