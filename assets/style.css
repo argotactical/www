@@ -188,7 +188,6 @@ main { flex: 1; }
 
 /* home: we fix, who we serve, quote, ink */
 .section h2 { font-size: 32px; font-weight: 600; color: var(--head); margin: 0 0 30px; }
-.section .post-list { margin: 0; max-width: none; }
 .quote { margin: 0; text-align: center; }
 .quote p { font-size: 28px; line-height: 1.5; color: var(--head); max-width: 900px; margin: 0 auto 16px; }
 .quote footer { color: #595959; }
